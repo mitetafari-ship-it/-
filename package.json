@@ -1,0 +1,11 @@
+{
+  "name": "night-market-stack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "夜市叠叠乐：抖音小游戏原型",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test test/*.test.js"
+  }
+}
