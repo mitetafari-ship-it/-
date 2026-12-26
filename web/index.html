@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <title>夜市叠叠乐</title>
+    <link rel="icon" href="data:," />
+    <style>
+      html, body { height: 100%; margin: 0; background: #0d0b1a; overflow: hidden; }
+      body { display: flex; align-items: center; justify-content: center; }
+      #game { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: none; cursor: pointer; }
+      @media (min-width: 600px) {
+        #game { height: min(94vh, 812px); width: auto; aspect-ratio: 375 / 812; border-radius: 28px; }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <script src="loader.js"></script>
+  </body>
+</html>

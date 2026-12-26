@@ -1,0 +1,9 @@
+{
+  "description": "夜市叠叠乐",
+  "projectname": "night-market-stack",
+  "appid": "testAppId",
+  "setting": {
+    "es6": true,
+    "urlCheck": true
+  }
+}
